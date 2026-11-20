@@ -4,6 +4,9 @@ google.com, pub-9938287133627323, DIRECT, f08c47fec0942fa0
 OWNERDOMAIN=dariast34.github.io
 ironsrc.com, 702851, DIRECT
 
+# Unity Ads (Bilisim Kasifi rewarded fallback, organization core ID)
+unity.com, 18968553792772, DIRECT, 96cabb5fbdde37a7
+
 # ironSource authorized resellers (docs.unity.com, list updated 2026-10-21)
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
